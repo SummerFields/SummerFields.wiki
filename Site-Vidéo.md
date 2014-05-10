@@ -4,7 +4,8 @@
 [Mod support](https://github.com/CuddleWoozle/SummerFields/wiki/Site-Mod-support) | 
 [Image](https://github.com/CuddleWoozle/SummerFields/wiki/Site-Image) | 
 **[Vidéo](https://github.com/CuddleWoozle/SummerFields/wiki/Site-Vidéo)** | 
-[FAQ](https://github.com/CuddleWoozle/SummerFields/wiki/Site-FAQ)
+[FAQ](https://github.com/CuddleWoozle/SummerFields/wiki/Site-FAQ) | 
+[Signature](https://github.com/CuddleWoozle/SummerFields/wiki/Site-Signature)
 
 **Titre :**  
 ![](http://s3.noelshack.com/uploads/images/20861251046262_videos.png)
