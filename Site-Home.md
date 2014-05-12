@@ -5,7 +5,8 @@
 [Image](https://github.com/CuddleWoozle/SummerFields/wiki/Site-Image) | 
 [Vidéo](https://github.com/CuddleWoozle/SummerFields/wiki/Site-Vidéo) | 
 [FAQ](https://github.com/CuddleWoozle/SummerFields/wiki/Site-FAQ) | 
-[Signature](https://github.com/CuddleWoozle/SummerFields/wiki/Site-Signature)
+[Signature](https://github.com/CuddleWoozle/SummerFields/wiki/Site-Signature) | 
+[Contribute](Site-Contribute)
 
 **Logo :**  
 ![](http://i.imgur.com/Iv1v4Xa.png)
