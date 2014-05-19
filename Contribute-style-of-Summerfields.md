@@ -1,0 +1,1 @@
+**SummerFields** doesn't really use a lot of hard outlines.  It uses a warmer color scheme and other little things that might help.  Including adding in a 'default color scheme' so people can grab colors easier. 
