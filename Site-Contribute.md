@@ -100,5 +100,15 @@ Then, made ​​the update.
 ```sh
 git fetch upstream
 ```
+And for every "branch" that interests you.
+
+```sh
+git checkout 1.7
+git merge upstream/1.7
+git checkout master
+git merge upstream/master
+git checkout ....
+git merge upstream/....
+```
 Think about it !
 
