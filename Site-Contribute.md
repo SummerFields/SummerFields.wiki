@@ -113,8 +113,8 @@ git checkout addon-model3d
 git merge upstream/addon-model3d
 git checkout minetest
 git merge upstream/minetest
-git checkout mod-twilightforest
-git merge upstream/mod-twilightforest
+git checkout mod_twilightforest
+git merge upstream/mod_twilightforest
 ```
 And push
 
