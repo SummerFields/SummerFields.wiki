@@ -103,12 +103,28 @@ git fetch upstream
 And for every "branch" that interests you.
 
 ```sh
-git checkout 1.7
-git merge upstream/1.7
 git checkout master
 git merge upstream/master
-git checkout ....
-git merge upstream/....
+git checkout 1.7
+git merge upstream/1.7
+git checkout FTB
+git merge upstream/FTB
+git checkout addon-model3d
+git merge upstream/addon-model3d
+git checkout minetest
+git merge upstream/minetest
+git checkout mod-twilightforest
+git merge upstream/mod-twilightforest
+```
+And push
+
+```sh
+git push origin master
+git push origin 1.7
+git push origin FTB
+git push origin addon-model3d
+git push origin minetest
+git push origin mod-twilightforest
 ```
 Think about it !
 
