@@ -105,26 +105,27 @@ And for every "branch" that interests you.
 ```sh
 git checkout master
 git merge upstream/master
+git push origin master
+
 git checkout 1.7
 git merge upstream/1.7
+git push origin 1.7
+
 git checkout FTB
 git merge upstream/FTB
+git push origin FTB
+
 git checkout addon-model3d
 git merge upstream/addon-model3d
+git push origin addon-model3d
+
 git checkout minetest
 git merge upstream/minetest
+git push origin minetest
+
 git checkout mod_twilightforest
 git merge upstream/mod_twilightforest
-```
-And push
-
-```sh
-git push origin master
-git push origin 1.7
-git push origin FTB
-git push origin addon-model3d
-git push origin minetest
-git push origin mod-twilightforest
+git push origin mod_twilightforest
 ```
 Think about it !
 
