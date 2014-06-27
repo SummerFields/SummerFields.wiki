@@ -23,9 +23,6 @@ You're at the right place.
 
 ## How to make a "pull request"
 
-To start you need to create your fork
-Once done, you clone your computer.
-
 To start you need to create your fork  
 Once done, you clone in your computer.
 
