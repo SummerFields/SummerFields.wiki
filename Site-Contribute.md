@@ -14,9 +14,9 @@ You have create a new texture, images, video, you want to propose a change in th
 
 You're at the right place.
 
-- You can [read the existing tickets](https://github.com/CuddleWoozle/SummerFields/issues?state=open), and give your opinion.
+- You can [read the existing tickets](https://github.com/SummerFields/SummerFields/issues?state=open), and give your opinion.
 
-- You can offering your contribution with a [ticket by clicking here](https://github.com/CuddleWoozle/SummerFields/issues/new).  
+- You can offering your contribution with a [ticket by clicking here](https://github.com/SummerFields/SummerFields/issues/new).  
   Add a title and a description, and waited for the opinions of others.
 
 ***
@@ -29,7 +29,7 @@ Once done, you clone in your computer.
 ```sh
 git clone git@github.com:PSEUDO/SummerFields.git
 cd SummerFields/
-git remote add upstream git@github.com:CuddleWoozle/SummerFields.git
+git remote add upstream git@github.com:SummerFields/SummerFields.git
 ```
 
 For each addition or modification, you must create a branch,  
@@ -65,13 +65,13 @@ git push
 ### go to github website -> New pull request
 
 For 1.7
-> base fork : **CuddleWoozle/SummerFields**  
+> base fork : **SummerFields/SummerFields**  
 > base : **1.7**  
 > head fork : **PSEUDO/SummerFields**  
 > compare : **1.7**
 
 or for snapshot
-> base fork : **CuddleWoozle/SummerFields**  
+> base fork : **SummerFields/SummerFields**  
 > base : **master**  
 > head fork : **PSEUDO/SummerFields**  
 > compare : **master**
@@ -90,7 +90,7 @@ Regularly you need to update your fork, to retrieve the change made by other peo
 If you have not done, add the original repo.
 
 ```sh
-git remote add upstream git@github.com:CuddleWoozle/SummerFields.git
+git remote add upstream git@github.com:SummerFields/SummerFields.git
 ```
 Then, made ​​the update.
 
