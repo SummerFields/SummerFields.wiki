@@ -14,6 +14,9 @@ You have create a new texture, images, video, you want to propose a change in th
 
 You're at the right place.
 
+- You can chat with the team on irc.
+irc://irc.freenode.net/SummerFields
+
 - You can [read the existing tickets](https://github.com/SummerFields/SummerFields/issues?state=open), and give your opinion.
 
 - You can offering your contribution with a [ticket by clicking here](https://github.com/SummerFields/SummerFields/issues/new).  
