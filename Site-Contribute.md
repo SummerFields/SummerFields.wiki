@@ -14,13 +14,12 @@ You have create a new texture, images, video, you want to propose a change in th
 
 You're at the right place.
 
-- You can chat with the team on IRC.
- - [irc://irc.freenode.net/SummerFields](irc://irc.freenode.net/SummerFields)
- - http://irc.lc/freenode/SummerFields
+- You can chat with the team on Discord.
+ - https://discord.gg/KKQ63tM 
 
 - On [Twitter](https://twitter.com/SummerFieldsMC)
 
-- Or on forums
+- Or on forums (nobody here)
  - [Minecraftforum.net EN](http://www.minecraftforum.net/forums/mapping-and-modding/resource-packs/1244128-summerfields-updated-for-1-7-9-now-with-even-moar)
  - [Minecraft.fr FR](http://minecraft.fr/forum/index.php?threads/1-7-10-summerfields-32x-now-with-even-moar-collaboration.123825/)
 
